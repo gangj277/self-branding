@@ -1,0 +1,140 @@
+{
+  "header": {
+    "about": "소개",
+    "arsenal": "역량",
+    "projects": "프로젝트",
+    "harnesses": "하네스",
+    "contact": "연락"
+  },
+  "hero": {
+    "name": "강지민",
+    "tagline": "개발, 디자인, 마케팅 중 하나를 선택하지 않습니다.",
+    "tagline2": "그 시스템을 직접 설계했습니다.",
+    "subtitle": "AI 얼리어답터 · 기업가 · 풀스펙트럼 빌더",
+    "cta": "내가 만든 것들 보기",
+    "scroll": "스크롤하여 탐색하기"
+  },
+  "manifesto": {
+    "label": "매니페스토",
+    "title": "인프라를 직접 설계했습니다.",
+    "titleAccent": "AI는 엔진일 뿐.",
+    "body": "다른 사람들이 AI가 결과를 내주길 기다리는 동안, 저는 워크플로우, 하네스, 시스템을 직접 엔지니어링해서 AI의 잠재력을 극한까지 끌어냅니다. 아이디어에서 프로덕션까지 파이프라인을 스스로 설계하고, 그래서 팀 전체가 해내지 못하는 것을 혼자 배포합니다. AI가 일을 대신하는 게 아닙니다. 제가 100×를 가능하게 하는 인프라를 만든 겁니다.",
+    "stat1Value": "100×",
+    "stat1Label": "생산성 배수",
+    "stat2Value": "2-3시간",
+    "stat2Label": "아이디어에서 프로덕션까지",
+    "stat3Value": "∞",
+    "stat3Label": "가능성"
+  },
+  "arsenal": {
+    "label": "역량",
+    "title": "한 사람.",
+    "titleAccent": "모든 분야.",
+    "subtitle": "인프라를 직접 설계했습니다. 모든 분야가 사정권 안에 있습니다.",
+    "build": {
+      "title": "개발",
+      "desc": "초고속 풀스택 개발. 컨셉에서 프로덕션 레디 제품까지 몇 시간. 클린 코드, 확장 가능한 아키텍처, 빠른 배포."
+    },
+    "design": {
+      "title": "디자인",
+      "desc": "직관적인 인터페이스. 차별화된 브랜드 아이덴티티. 말보다 먼저 전달되는 비주얼 시스템."
+    },
+    "market": {
+      "title": "마케팅",
+      "desc": "성장 전략, 전환을 이끄는 콘텐츠, 도달하는 캠페인. 콜드 아웃리치에서 바이럴 루프까지 — 주목을 끄는 법을 압니다."
+    },
+    "lead": {
+      "title": "리더십",
+      "desc": "창업가 마인드셋. 비전을 보고, 방향을 설정하고, 끈질기게 실행합니다. 여러 벤처를 동시에 구축합니다."
+    }
+  },
+  "projects": {
+    "label": "트랙 레코드",
+    "title": "제가 만든",
+    "titleAccent": "것들",
+    "subtitle": "직접 구축한 AI 워크플로우로 배포한 40개 이상의 제품, 도구, 벤처 중 일부입니다.",
+    "totalCount": "40+",
+    "totalLabel": "배포한 프로젝트",
+    "items": [
+      {
+        "name": "OpenResearch",
+        "tag": "리서치 CLI",
+        "desc": "로컬 퍼스트 리서치 CLI 에이전트. 학술 논문 통합 검색, PDF 파싱, 근거 추출, 지식 그래프 구축을 플러거블 스킬로 구현. 연구자를 위한 Cursor."
+      },
+      {
+        "name": "Decision Engine",
+        "tag": "리서치 도구",
+        "desc": "크롬 확장 프로그램 기반 AI 리서치 어시스턴트. 실시간 WebSocket 스트리밍, 시맨틱 청킹, 소스 간 관계 그래프 매핑."
+      },
+      {
+        "name": "Kinetic",
+        "tag": "크리에이티브 도구",
+        "desc": "AI 모션 그래픽 생성기. 자연어로 애니메이션을 설명하면 프로덕션 레디 Remotion 컴포지션을 생성. Next.js + FastAPI 터보레포."
+      },
+      {
+        "name": "CleanCrypto",
+        "tag": "크립토",
+        "desc": "크립토 스캠 구조를 재설계하는 제품. 프로토콜 레벨에서 스캠 패턴을 해체하고, 크립토 생태계의 투명성과 신뢰를 재구상합니다."
+      },
+      {
+        "name": "TAM",
+        "tag": "AI 플랫폼",
+        "desc": "아이들을 위한 AI 네이티브 경험 플랫폼. 다양한 세계와 역할을 넘나드는 일일 미션 — 시험이 아닌 선택을 통한 자기 발견. 행동 패턴 기반 동적 취향 매핑."
+      },
+      {
+        "name": "Quant Trading Agent",
+        "tag": "핀테크",
+        "desc": "정량적 크립토 트레이딩 에이전트. 차트 패턴 인식, 기술 지표, 온체인 분석까지 실제 ML 모델 탑재. 단순 LLM 챗봇이 아닌 실전 투자."
+      },
+      {
+        "name": "Distill",
+        "tag": "프로덕트 도구",
+        "desc": "회사 데이터에서 근거 기반 Decision Card를 생성하는 AI 네이티브 프로덕트 의사결정 엔진. PM을 위한 Cursor."
+      },
+      {
+        "name": "Data Bridge",
+        "tag": "데이터 인프라",
+        "desc": "SQL 데이터베이스를 LLM 검색 가능한 구조로 변환하는 최적화된 온톨로지 아키텍처 데이터 통합 엔진."
+      }
+    ]
+  },
+  "harnesses": {
+    "label": "에이전트 하네스",
+    "title": "AI를 그냥 쓰지 않습니다.",
+    "titleAccent": "직접 엔지니어링합니다.",
+    "subtitle": "Claude Code와 Codex의 기본 역량을 넘어서기 위해 구축한 23개의 커스텀 스킬. 범용 AI를 도메인 특화 머신으로 변환하는 프로덕션급 하네스입니다.",
+    "count": "23",
+    "countLabel": "엔지니어링한 커스텀 스킬",
+    "categories": [
+      {
+        "name": "크리에이티브 프로덕션",
+        "skills": ["Remotion Video Creator", "PowerPoint Deck Generator", "Card News Generator", "Poster Generator", "ImageGen", "Canva Automation"]
+      },
+      {
+        "name": "리서치 & 인텔리전스",
+        "skills": ["Research Consulting", "AI Paper Tracking", "Daily World Briefing", "Meeting Recorder", "Survey Creator", "Investment Intel Briefing"]
+      },
+      {
+        "name": "마케팅 & 아웃리치",
+        "skills": ["Cold Outreach System", "Content Engine", "Launch Playbook", "Korean Researcher Outreach", "SEO/GEO Optimizer"]
+      },
+      {
+        "name": "인프라 & 메타",
+        "skills": ["Agent Eval Pipeline", "LangGraph Agent Builder", "OpenRouter LLM Gateway", "Skill Creator", "Quant Algorithm Creator"]
+      }
+    ],
+    "footer": "각 스킬 = 레퍼런스 문서, 도메인 로직, 프로덕션 가드레일을 갖춘 완전한 워크플로우 하네스."
+  },
+  "connect": {
+    "label": "연락",
+    "title": "함께 무언가를",
+    "titleAccent": "만들어 봅시다.",
+    "subtitle": "아이디어, 프로젝트, 또는 AI의 미래에 대해 이야기하고 싶으시다면 — 의미 있는 대화는 언제든 환영합니다.",
+    "cta": "연락하기",
+    "emailPlaceholder": "hello@jiminkang.com"
+  },
+  "footer": {
+    "copyright": "© 2026 강지민. All rights reserved.",
+    "builtWith": "지민이 설계하고, AI로 가속했습니다."
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "header": {
+    "about": "About",
+    "arsenal": "Arsenal",
+    "projects": "Projects",
+    "harnesses": "Harnesses",
+    "contact": "Contact"
+  },
+  "hero": {
+    "name": "Jimin Kang",
+    "tagline": "I don't choose between building, designing, or marketing.",
+    "tagline2": "I engineered the system to do it all.",
+    "subtitle": "AI Early Adopter · Entrepreneur · Full-Spectrum Builder",
+    "cta": "See What I Build",
+    "scroll": "Scroll to explore"
+  },
+  "manifesto": {
+    "label": "MANIFESTO",
+    "title": "I built the infrastructure.",
+    "titleAccent": "AI is just the engine.",
+    "body": "While others wait for AI to hand them results, I engineered the workflows, harnesses, and systems that squeeze every ounce of potential from it. I architect my own pipelines — from ideation to production — and that's how I ship what entire teams can't. This isn't AI doing the work for me. It's me designing the infrastructure that makes 100× possible.",
+    "stat1Value": "100×",
+    "stat1Label": "Productivity Multiplier",
+    "stat2Value": "2-3h",
+    "stat2Label": "Idea to Production",
+    "stat3Value": "∞",
+    "stat3Label": "Possibilities"
+  },
+  "arsenal": {
+    "label": "ARSENAL",
+    "title": "One person.",
+    "titleAccent": "Every discipline.",
+    "subtitle": "I engineered the infrastructure. Every discipline is now within reach.",
+    "build": {
+      "title": "Build",
+      "desc": "Full-stack development at blazing speed. From concept to production-ready product in hours. Clean code, scalable architecture, shipped fast."
+    },
+    "design": {
+      "title": "Design",
+      "desc": "Interfaces that feel right. Brand identities that stand out. Visual systems that communicate before words do."
+    },
+    "market": {
+      "title": "Market",
+      "desc": "Growth strategies, content that converts, campaigns that reach. From cold outreach to viral loops — I know how to get attention."
+    },
+    "lead": {
+      "title": "Lead",
+      "desc": "Founder mentality. I see the vision, set the direction, and execute relentlessly. Building multiple ventures simultaneously."
+    }
+  },
+  "projects": {
+    "label": "TRACK RECORD",
+    "title": "Things I've",
+    "titleAccent": "Built",
+    "subtitle": "A selection from 40+ products, tools, and ventures — each shipped through my own AI-powered workflow.",
+    "totalCount": "40+",
+    "totalLabel": "Projects shipped",
+    "items": [
+      {
+        "name": "OpenResearch",
+        "tag": "Research CLI",
+        "desc": "Local-first research CLI agent. Federated academic search, PDF parsing, evidence extraction, and knowledge graph building with pluggable skills. Cursor for researchers."
+      },
+      {
+        "name": "Decision Engine",
+        "tag": "Research Tool",
+        "desc": "AI research assistant with Chrome extension, real-time WebSocket streaming, semantic chunking, and relationship graph mapping between sources."
+      },
+      {
+        "name": "Kinetic",
+        "tag": "Creative Tool",
+        "desc": "AI-powered motion graphics generator. Describe animations in natural language, get production-ready Remotion compositions. Turborepo monorepo with Next.js + FastAPI."
+      },
+      {
+        "name": "CleanCrypto",
+        "tag": "Crypto",
+        "desc": "Redesigning how crypto scams are structured. A product that reimagines transparency and trust in the crypto ecosystem — exposing and dismantling scam patterns at the protocol level."
+      },
+      {
+        "name": "TAM",
+        "tag": "AI Platform",
+        "desc": "AI-native experience platform for kids. Daily missions across diverse worlds and roles — building self-discovery through choices, not tests. Dynamic taste mapping from behavioral patterns."
+      },
+      {
+        "name": "Quant Trading Agent",
+        "tag": "FinTech",
+        "desc": "Quantitative crypto trading agent with real ML models — chart pattern recognition, technical indicators, on-chain analysis. Not just an LLM chatbot."
+      },
+      {
+        "name": "Distill",
+        "tag": "Product Tool",
+        "desc": "AI-native product decision engine generating evidence-backed Decision Cards from company data. Cursor for Product Managers."
+      },
+      {
+        "name": "Data Bridge",
+        "tag": "Data Infrastructure",
+        "desc": "Data integration engine that builds optimized ontology architecture, turning SQL databases into LLM-searchable structures for AI-native retrieval."
+      }
+    ]
+  },
+  "harnesses": {
+    "label": "AGENT HARNESSES",
+    "title": "I don't just use AI.",
+    "titleAccent": "I engineer it.",
+    "subtitle": "23 custom skills built to push Claude Code and Codex beyond their default capabilities. Each one is a production-grade harness that turns a general AI into a domain-specific machine.",
+    "count": "23",
+    "countLabel": "Custom skills engineered",
+    "categories": [
+      {
+        "name": "Creative Production",
+        "skills": ["Remotion Video Creator", "PowerPoint Deck Generator", "Card News Generator", "Poster Generator", "ImageGen", "Canva Automation"]
+      },
+      {
+        "name": "Research & Intelligence",
+        "skills": ["Research Consulting", "AI Paper Tracking", "Daily World Briefing", "Meeting Recorder", "Survey Creator", "Investment Intel Briefing"]
+      },
+      {
+        "name": "Marketing & Outreach",
+        "skills": ["Cold Outreach System", "Content Engine", "Launch Playbook", "Korean Researcher Outreach", "SEO/GEO Optimizer"]
+      },
+      {
+        "name": "Infrastructure & Meta",
+        "skills": ["Agent Eval Pipeline", "LangGraph Agent Builder", "OpenRouter LLM Gateway", "Skill Creator", "Quant Algorithm Creator"]
+      }
+    ],
+    "footer": "Each skill = a complete workflow harness with reference docs, domain logic, and production guardrails."
+  },
+  "connect": {
+    "label": "CONNECT",
+    "title": "Let's build",
+    "titleAccent": "something together.",
+    "subtitle": "Whether you have an idea, a project, or just want to talk about the future of AI — I'm always open to meaningful conversations.",
+    "cta": "Get in Touch",
+    "emailPlaceholder": "hello@jiminkang.com"
+  },
+  "footer": {
+    "copyright": "© 2026 Jimin Kang. All rights reserved.",
+    "builtWith": "Engineered by Jimin, accelerated by AI."
+  }
+}
